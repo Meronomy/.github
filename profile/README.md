@@ -1,6 +1,6 @@
-# Meronomy
+# Meronymy
 
-Meronomy is a holding namespace for systems, tools, and experiments
+Meronymy is a holding namespace for systems, tools, and experiments
 designed around part–whole architectures.
 
 Projects here range from infrastructure and tooling to exploratory
