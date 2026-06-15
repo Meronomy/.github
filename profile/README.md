@@ -1,11 +1,17 @@
 # Meronymy
 
-Meronymy is a holding namespace for systems, tools, and experiments
-designed around part–whole architectures.
+Meronymy is a systems company focused on building software, infrastructure, and applied research around part–whole relationships.
 
-Projects here range from infrastructure and tooling to exploratory
-systems research. Individual repositories are intentionally scoped
-and may evolve independently.
+The name comes from linguistics: a *meronym* is a component of a larger system. That principle guides how projects are designed here—modular, composable, and capable of evolving independently while contributing to a larger whole.
 
-This organization prioritizes clarity, composability, and long-term
-maintainability over short-term optimization.
+Projects span automation, AI systems, developer tooling, data infrastructure, and experimental software.
+
+The goal is simple: build durable systems that remain understandable, maintainable, and useful over time.
+
+**Principles**
+
+* Systems over features
+* Composition over complexity
+* Clarity over cleverness
+* Long-term maintainability over short-term optimization
+* Experimentation grounded in practical utility
